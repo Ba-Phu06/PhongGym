@@ -1,0 +1,145 @@
+:root {
+  --bg-page: #f4f6f5;
+  --bg-surface: #e8eeec;
+  --bg-elevated: #ffffff;
+  --bg-deep: #0f2421;
+  --bg-deep-soft: #16322e;
+
+  --text-primary: #10201e;
+  --text-muted: #4a5d5a;
+  --text-on-deep: #f2f6f5;
+  --text-muted-on-deep: #b9ccc8;
+
+  --accent: #146356;
+  --accent-hover: #0e4d42;
+  --accent-soft: #d7eae6;
+
+  --border-subtle: rgba(16, 32, 30, 0.12);
+  --border-strong: rgba(16, 32, 30, 0.24);
+  --border-on-deep: rgba(242, 246, 245, 0.18);
+
+  --state-error: #b42318;
+  --state-error-bg: #fef3f2;
+  --state-valid: #146356;
+
+  --font-display: 'Bricolage Grotesque', 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-body: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+
+  --text-hero: clamp(2.85rem, 6.4vw, 5.5rem);
+  --text-heading: clamp(1.75rem, 3vw, 2.5rem);
+  --text-body: 1.0625rem;
+  --text-sm: 0.875rem;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-med: 220ms;
+  --container-max: 1240px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+h2 {
+  font-size: var(--text-heading);
+  line-height: 1.15;
+}
+
+h3 {
+  font-size: var(--text-body);
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+p,
+li {
+  font-size: var(--text-body);
+}
+
+.prose {
+  max-width: 65ch;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

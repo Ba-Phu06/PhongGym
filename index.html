@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lặng | Phòng tập riêng tư chuẩn sạch tại Mỹ An, Đà Nẵng</title>
+    <meta name="description" content="Lặng là phòng gym riêng tư giới hạn 12 hội viên mỗi khung giờ tại Mỹ An, Đà Nẵng. Không gian sạch chuẩn khách sạn, phòng tập 1:1 và khu phục hồi khép kín." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/layout.css" />
+    <link rel="stylesheet" href="./styles/components.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-mark">Lặng</a>
+        <nav class="primary-nav" aria-label="Điều hướng chính">
+          <a class="nav-link" href="#khong-gian">Không gian</a>
+          <a class="nav-link" href="#tieu-chuan">Tiêu chuẩn sạch</a>
+          <a class="nav-link" href="#khung-gio">Khung giờ tĩnh</a>
+          <a class="nav-link" href="#hoi-vien">Hội viên</a>
+        </nav>
+        <div class="header-actions">
+          <button type="button" class="btn-primary btn-header header-cta" data-open-visit>Đặt lịch tham quan</button>
+          <button type="button" id="menu-toggle" class="menu-toggle" aria-controls="mobile-nav-dialog" aria-label="Mở trình đơn điều hướng">Trình đơn</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-media">
+          <img src="./assets/images/hero-studio.jpg" alt="Không gian phòng tập Lặng tại Đà Nẵng với tường đá sáng màu, thiết bị thép đen mờ và ánh sáng tự nhiên" width="1600" height="900" fetchpriority="high" />
+        </div>
+        <div class="hero-content">
+          <h1 id="hero-heading" class="hero-title">Không gian tập riêng tư giữa lòng Đà&nbsp;Nẵng</h1>
+          <p class="hero-copy">Giới hạn 12 hội viên mỗi khung giờ tại Mỹ An. Thiết bị tinh gọn, ánh sáng tự nhiên và sự riêng tư tuyệt đối.</p>
+          <div class="hero-action">
+            <button type="button" class="btn-primary" data-open-visit>Đặt lịch tham quan riêng</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="khong-gian" class="section reveal-section" aria-labelledby="spaces-heading">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="spaces-heading">Bốn khu vực chuyên biệt, không chờ đợi thiết bị</h2>
+            <div id="space-tablist" class="segmented" role="tablist" aria-label="Các khu vực tập luyện">
+              <button type="button" id="tab-strength" class="segmented-item" role="tab" aria-selected="true" aria-controls="panel-strength" data-space="strength">Khu tạ tự do</button>
+              <button type="button" id="tab-private-suite" class="segmented-item" role="tab" aria-selected="false" aria-controls="panel-private-suite" tabindex="-1" data-space="private-suite">Phòng riêng 1:1</button>
+              <button type="button" id="tab-recovery" class="segmented-item" role="tab" aria-selected="false" aria-controls="panel-recovery" tabindex="-1" data-space="recovery">Khu phục hồi</button>
+              <button type="button" id="tab-cardio" class="segmented-item" role="tab" aria-selected="false" aria-controls="panel-cardio" tabindex="-1" data-space="cardio">Góc cardio</button>
+            </div>
+          </div>
+          <div id="space-panels"></div>
+        </div>
+      </section>
+
+      <section id="tieu-chuan" class="section section-deep reveal-section" aria-labelledby="hygiene-heading">
+        <div class="container hygiene-grid">
+          <div>
+            <h2 id="hygiene-heading">Sạch chuẩn khách sạn, yên tĩnh như phòng tập tại nhà</h2>
+            <p class="muted prose" style="margin-top: 1.25rem">Mọi chi tiết vận hành tại Lặng được thiết kế để bạn bước vào buổi tập với cảm giác thoáng nhẹ, khô ráo và không bị làm phiền bởi đám đông hay tiếng nhạc chói tai.</p>
+          </div>
+          <ul class="hygiene-list">
+            <li><h3>Không khí lọc sạch bụi mịn và kiểm soát độ ẩm cả ngày</h3><p>Hệ thống cấp khí tươi kết hợp màng lọc HEPA giữ không gian mát dịu, không ẩm mốc ngay cả trong mùa mưa ven biển miền Trung.</p></li>
+            <li><h3>Khử khuẩn bề mặt thiết bị sau từng khung giờ</h3><p>Đội ngũ vận hành vệ sinh tay cầm, ghế tập và thảm bằng dung dịch gốc thực vật không mùi hắc, đồng thời lau khô toàn bộ khu vực phòng tắm sau mỗi lượt dùng.</p></li>
+            <li><h3>Buồng tắm khép kín và tủ khóa sinh trắc học cá nhân</h3><p>Từng buồng tắm có khu thay đồ khô tách biệt, khăn bông trắng dệt dày giặt tiệt trùng và bộ chăm sóc cá nhân chuẩn spa.</p></li>
+            <li><h3>Chính sách hạn chế quay phim và giữ âm lượng êm dịu</h3><p>Không đặt chân máy quay tại khu tập chung, âm nhạc được tiết chế ở mức nhẹ để giữ trọn sự riêng tư cho từng hội viên.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="khung-gio" class="section reveal-section" aria-labelledby="schedule-heading">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="schedule-heading">Chọn khung giờ thưa người theo nhịp sống của bạn</h2>
+            <div id="schedule-filter" class="segmented" role="radiogroup" aria-label="Lọc khung giờ trong ngày">
+              <button type="button" class="segmented-item" role="radio" aria-checked="true" data-window="morning">Buổi sáng</button>
+              <button type="button" class="segmented-item" role="radio" aria-checked="false" tabindex="-1" data-window="midday">Buổi trưa</button>
+              <button type="button" class="segmented-item" role="radio" aria-checked="false" tabindex="-1" data-window="evening">Buổi chiều tối</button>
+            </div>
+          </div>
+          <div id="schedule-list" class="schedule-list" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="hoi-vien" class="section section-surface reveal-section" aria-labelledby="membership-heading">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="membership-heading">Gói hội viên giới hạn suất tại Đà&nbsp;Nẵng</h2>
+            <label class="billing-switch" for="billing-quarterly">
+              <input id="billing-quarterly" class="billing-input" type="checkbox" />
+              <span class="switch-track" aria-hidden="true"></span>
+              <span>Thanh toán theo quý (tiết kiệm 15%)</span>
+            </label>
+          </div>
+          <div class="tier-grid" role="radiogroup" aria-label="Chọn hạng hội viên">
+            <label class="tier-option" data-tier-id="off-peak">
+              <span class="tier-head"><h3>Khung giờ tĩnh</h3><input type="radio" name="selectedTier" value="off-peak" /></span>
+              <span class="tier-price tabular" data-tier-price>1.800.000đ</span>
+              <span class="tier-unit muted" data-tier-unit>mỗi tháng, không ràng buộc dài hạn</span>
+              <p class="muted">Tập luyện mỗi ngày từ 09:00 đến 15:30 trong không gian thưa người nhất.</p>
+              <ul class="tier-features">
+                <li>Đầy đủ khu tạ tự do và góc cardio hướng xanh</li>
+                <li>Buồng tắm riêng, khăn bông và tủ khóa sinh trắc học</li>
+                <li>Gửi ô tô và xe máy miễn phí có mái che</li>
+              </ul>
+            </label>
+            <label class="tier-option" data-tier-id="all-access">
+              <span class="tier-head"><h3>Toàn thời gian</h3><input type="radio" name="selectedTier" value="all-access" checked /></span>
+              <span class="tier-price tabular" data-tier-price>2.900.000đ</span>
+              <span class="tier-unit muted" data-tier-unit>mỗi tháng, không ràng buộc dài hạn</span>
+              <p class="muted">Ra vào linh hoạt từ 05:30 đến 21:30 mỗi ngày kèm trọn gói khu phục hồi.</p>
+              <ul class="tier-features">
+                <li>Đặt trước mọi khung giờ trong ngày không giới hạn</li>
+                <li>Sử dụng phòng xông khô gỗ tuyết tùng và bể ngâm lạnh</li>
+                <li>Hai buổi đánh giá thể trạng và giáo án cá nhân mỗi quý</li>
+              </ul>
+            </label>
+            <label class="tier-option" data-tier-id="private-suite">
+              <span class="tier-head"><h3>Phòng riêng 1:1</h3><input type="radio" name="selectedTier" value="private-suite" /></span>
+              <span class="tier-price tabular" data-tier-price>6.500.000đ</span>
+              <span class="tier-unit muted" data-tier-unit>mỗi tháng, không ràng buộc dài hạn</span>
+              <p class="muted">Ưu tiên đặt phòng tập khép kín cùng tám buổi kèm riêng mỗi tháng.</p>
+              <ul class="tier-features">
+                <li>Toàn bộ quyền lợi của hạng Toàn thời gian</li>
+                <li>Đặt trước phòng tập kín 1:1 không phụ phí thuê phòng</li>
+                <li>Tủ đồ cố định và giặt ủi trang phục tập trong ngày</li>
+              </ul>
+            </label>
+          </div>
+          <div class="membership-footer">
+            <p class="muted prose">Toàn bộ hạng hội viên đều bao gồm một buổi tham quan và tập thử riêng trước khi đăng ký chính thức.</p>
+            <button type="button" id="membership-cta" class="btn-primary">Đăng ký giữ suất tham quan</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="lien-he" class="section reveal-section" aria-labelledby="visit-heading">
+        <div class="container location-grid">
+          <div>
+            <h2 id="visit-heading">Đặt lịch tham quan riêng tại Mỹ An</h2>
+            <p class="muted prose" style="margin-top: 1rem">Chúng tôi tiếp đón từng khách theo lịch hẹn để đảm bảo sự yên tĩnh cho hội viên đang tập. Mỗi buổi tham quan kéo dài 20 phút cùng quản lý cơ sở.</p>
+            <ul class="location-facts">
+              <li><strong>Địa chỉ:</strong> 38 An Thượng 4, Phường Mỹ An, Quận Ngũ Hành Sơn, Đà Nẵng</li>
+              <li class="tabular"><strong>Giờ mở cửa:</strong> 05:30 đến 21:30, Thứ Hai đến Chủ Nhật</li>
+              <li><strong>Chỗ đỗ xe:</strong> Bãi ô tô và xe máy có mái che riêng phía sau sảnh</li>
+              <li class="tabular"><strong>Điện thoại:</strong> 0236 398 4210</li>
+            </ul>
+          </div>
+          <form id="inline-visit-form" class="visit-form" novalidate>
+            <div class="field">
+              <label for="inline-name">Họ và tên</label>
+              <span id="inline-name-hint" class="field-hint">Nhập tên bạn muốn lễ tân xưng hô khi đón tiếp</span>
+              <input id="inline-name" name="fullName" type="text" required minlength="2" autocomplete="name" aria-describedby="inline-name-hint" data-error="inline-name-error" />
+              <div id="inline-name-error" class="error-msg"><span role="img" aria-label="Lỗi">!</span> Vui lòng nhập họ và tên từ 2 ký tự trở lên.</div>
+            </div>
+            <div class="field">
+              <label for="inline-phone">Số điện thoại</label>
+              <span id="inline-phone-hint" class="field-hint">Định dạng 10 chữ số, ví dụ 0905123456</span>
+              <input id="inline-phone" name="phone" type="tel" required pattern="0[0-9]{9}" autocomplete="tel" aria-describedby="inline-phone-hint" data-error="inline-phone-error" />
+              <div id="inline-phone-error" class="error-msg"><span role="img" aria-label="Lỗi">!</span> Vui lòng nhập số điện thoại di động gồm 10 chữ số bắt đầu bằng số 0.</div>
+            </div>
+            <div class="field">
+              <label for="inline-slot">Khung giờ thuận tiện</label>
+              <select id="inline-slot" name="slot" required>
+                <option value="07:00 đến 08:30">07:00 đến 08:30 (Buổi sáng)</option><option value="10:00 đến 11:00">10:00 đến 11:00 (Buổi sáng muộn)</option>
+                <option value="12:30 đến 14:00">12:30 đến 14:00 (Buổi trưa yên tĩnh)</option><option value="17:00 đến 18:30">17:00 đến 18:30 (Buổi chiều)</option>
+                <option value="18:30 đến 20:00">18:30 đến 20:00 (Buổi tối)</option>
+              </select>
+            </div>
+            <input type="hidden" name="plan" value="Toàn thời gian" />
+            <button type="submit" class="btn-primary">Gửi lịch hẹn tham quan</button>
+            <div class="form-status" data-form-status role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner">
+          <a href="#top" class="brand-mark">Lặng</a>
+          <div class="footer-links">
+            <a href="#khong-gian">Không gian</a><a href="#tieu-chuan">Tiêu chuẩn sạch</a>
+            <a href="#khung-gio">Khung giờ tĩnh</a><a href="#hoi-vien">Hội viên</a><a href="#lien-he">Tham quan Mỹ An</a>
+          </div>
+        </div>
+        <div class="footer-meta">
+          <span>38 An Thượng 4, Mỹ An, Ngũ Hành Sơn, Đà Nẵng</span>
+          <span class="tabular">Mở cửa 05:30 đến 21:30 mỗi ngày</span>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="visit-dialog" closedby="any" aria-labelledby="visit-dialog-title">
+      <div class="dialog-head">
+        <h2 id="visit-dialog-title">Đặt lịch tham quan riêng</h2>
+        <button type="button" class="dialog-close" data-close-dialog aria-label="Đóng hộp thoại">Đóng</button>
+      </div>
+      <form id="modal-visit-form" class="visit-form" novalidate>
+        <div class="field">
+          <label for="modal-name">Họ và tên</label>
+          <span id="modal-name-hint" class="field-hint">Nhập tên để quản lý cơ sở chuẩn bị đón tiếp</span>
+          <input id="modal-name" name="fullName" type="text" required minlength="2" autocomplete="name" aria-describedby="modal-name-hint" data-error="modal-name-error" />
+          <div id="modal-name-error" class="error-msg"><span role="img" aria-label="Lỗi">!</span> Vui lòng nhập họ và tên từ 2 ký tự trở lên.</div>
+        </div>
+        <div class="field">
+          <label for="modal-phone">Số điện thoại</label>
+          <span id="modal-phone-hint" class="field-hint">Định dạng 10 chữ số, ví dụ 0905123456</span>
+          <input id="modal-phone" name="phone" type="tel" required pattern="0[0-9]{9}" autocomplete="tel" aria-describedby="modal-phone-hint" data-error="modal-phone-error" />
+          <div id="modal-phone-error" class="error-msg"><span role="img" aria-label="Lỗi">!</span> Vui lòng nhập số điện thoại 10 chữ số bắt đầu bằng số 0.</div>
+        </div>
+        <div class="field">
+          <label for="modal-slot">Khung giờ mong muốn</label>
+          <select id="modal-slot" name="slot" required>
+            <option value="05:30 đến 07:00">05:30 đến 07:00</option><option value="07:00 đến 08:30">07:00 đến 08:30</option><option value="08:30 đến 10:00">08:30 đến 10:00</option>
+            <option value="10:00 đến 11:00">10:00 đến 11:00</option><option value="11:00 đến 12:30">11:00 đến 12:30</option><option value="12:30 đến 14:00">12:30 đến 14:00</option>
+            <option value="14:00 đến 15:30">14:00 đến 15:30</option><option value="15:30 đến 17:00">15:30 đến 17:00</option><option value="17:00 đến 18:30">17:00 đến 18:30</option>
+            <option value="18:30 đến 20:00">18:30 đến 20:00</option><option value="20:00 đến 21:30">20:00 đến 21:30</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="modal-plan">Hạng hội viên quan tâm</label>
+          <select id="modal-plan" name="plan" required>
+            <option value="Khung giờ tĩnh">Khung giờ tĩnh</option><option value="Toàn thời gian" selected>Toàn thời gian</option><option value="Phòng riêng 1:1">Phòng riêng 1:1</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary">Xác nhận lịch tham quan</button>
+        <div class="form-status" data-form-status role="status" aria-live="polite" hidden></div>
+      </form>
+    </dialog>
+
+    <dialog id="mobile-nav-dialog" closedby="any" aria-label="Điều hướng chính">
+      <div class="dialog-head"><span class="brand-mark">Lặng</span><button type="button" class="dialog-close" data-close-dialog aria-label="Đóng trình đơn">Đóng</button></div>
+      <ul class="mobile-nav-list">
+        <li><a href="#khong-gian">Không gian</a></li><li><a href="#tieu-chuan">Tiêu chuẩn sạch</a></li>
+        <li><a href="#khung-gio">Khung giờ tĩnh</a></li><li><a href="#hoi-vien">Hội viên</a></li><li><a href="#lien-he">Địa chỉ Mỹ An</a></li>
+      </ul>
+      <button type="button" class="btn-primary" style="width: 100%" data-open-visit>Đặt lịch tham quan riêng</button>
+    </dialog>
+    <script type="module" src="./scripts/main.js"></script>
+  </body>
+</html>
